@@ -1,0 +1,588 @@
+/*
+ * Easy2Drive Gestion, IHM moderne.
+ * Thème de base : AtlantaFX (PrimerLight). Toutes les couleurs de l'application sont définies ici,
+ * sous forme de variables ; aucune couleur n'est écrite dans le code Java.
+ */
+
+/* ============================================================ variables */
+
+.root {
+    /* Direction artistique */
+    -e2d-principale: #9293e7;          /* boutons, leçon sélectionnée, jour actuel */
+    -e2d-principale-survol: #8384e0;
+    -e2d-fond: #f0f2fd;
+    -e2d-surface: #ffffff;
+    -e2d-texte: #1c1d4a;
+    -e2d-texte-secondaire: #5f6180;
+    -e2d-texte-inverse: #ffffff;
+    -e2d-accent: #3d3ea3;              /* élément actif, ligne de l'heure actuelle */
+    -e2d-clair: #dcdcf8;
+    -e2d-survol: #e8e9fb;
+    -e2d-bordure: #e2e4f6;
+    -e2d-danger: #a3263a;
+    -e2d-danger-clair: #f8e3e6;
+    -e2d-logo-chiffre: #5b5cc4;        /* le « 2 » du logo */
+
+    /* Une couleur par formateur dans le planning */
+    -e2d-formateur-0: -e2d-principale;
+    -e2d-formateur-1: -e2d-clair;
+    -e2d-formateur-2: -e2d-surface;
+    -e2d-formateur-3: #c3c4f3;
+    -e2d-formateur-4: #eef0fd;
+    -e2d-formateur-5: -e2d-accent;
+
+    /* Variables d'AtlantaFX redirigées vers la palette */
+    -color-bg-default: -e2d-surface;
+    -color-bg-subtle: -e2d-fond;
+    -color-bg-overlay: -e2d-surface;
+    -color-fg-default: -e2d-texte;
+    -color-fg-muted: -e2d-texte-secondaire;
+    -color-fg-subtle: -e2d-texte-secondaire;
+    -color-border-default: -e2d-bordure;
+    -color-border-muted: -e2d-bordure;
+    -color-border-subtle: -e2d-bordure;
+    -color-accent-fg: -e2d-accent;
+    -color-accent-emphasis: -e2d-principale;
+    -color-accent-muted: -e2d-clair;
+    -color-accent-subtle: -e2d-clair;
+    -color-danger-fg: -e2d-danger;
+    -color-danger-emphasis: -e2d-danger;
+    -color-danger-muted: -e2d-danger-clair;
+    -color-danger-subtle: -e2d-danger-clair;
+
+    -fx-font-family: "Inter";
+    -fx-font-size: 14px;
+    -fx-background-color: -e2d-fond;
+}
+
+/* ============================================================ typographie */
+
+.titre-page {
+    -fx-font-family: "Inter";
+    -fx-font-weight: bold;
+    -fx-font-size: 30px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.titre-section {
+    -fx-font-family: "Inter";
+    -fx-font-weight: bold;
+    -fx-font-size: 22px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.sous-titre {
+    -fx-font-size: 15px;
+    -fx-text-fill: -e2d-texte-secondaire;
+}
+
+.texte-secondaire {
+    -fx-text-fill: -e2d-texte-secondaire;
+}
+
+.texte-fort {
+    -fx-font-family: "Inter SemiBold";
+    -fx-text-fill: -e2d-texte;
+}
+
+.message-erreur {
+    -fx-text-fill: -e2d-danger;
+}
+
+/* ============================================================ cartes */
+
+.carte {
+    -fx-background-color: -e2d-surface;
+    -fx-background-radius: 16;
+    -fx-border-color: -e2d-bordure;
+    -fx-border-radius: 16;
+    -fx-padding: 20;
+}
+
+.carte-titre {
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 17px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.indicateur-valeur {
+    -fx-font-family: "Inter";
+    -fx-font-weight: bold;
+    -fx-font-size: 32px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.indicateur-libelle {
+    -fx-text-fill: -e2d-texte-secondaire;
+}
+
+.indicateur .ikonli-font-icon {
+    -fx-icon-color: -e2d-accent;
+    -fx-icon-size: 22px;
+}
+
+.indicateur.alerte .indicateur-valeur,
+.indicateur.alerte .ikonli-font-icon {
+    -fx-text-fill: -e2d-danger;
+    -fx-icon-color: -e2d-danger;
+}
+
+.badge {
+    -fx-background-color: -e2d-clair;
+    -fx-background-radius: 8;
+    -fx-padding: 2 8;
+    -fx-text-fill: -e2d-accent;
+    -fx-font-size: 12px;
+}
+
+.badge.danger {
+    -fx-background-color: -e2d-danger-clair;
+    -fx-text-fill: -e2d-danger;
+}
+
+.bandeau-alerte {
+    -fx-background-color: -e2d-danger-clair;
+    -fx-background-radius: 12;
+    -fx-padding: 12 16;
+    -fx-text-fill: -e2d-danger;
+}
+
+.bandeau-info {
+    -fx-background-color: -e2d-fond;
+    -fx-background-radius: 12;
+    -fx-padding: 12 16;
+    -fx-text-fill: -e2d-texte;
+}
+
+/* ============================================================ barre latérale */
+
+.barre-laterale {
+    -fx-background-color: -e2d-surface;
+    -fx-border-color: transparent -e2d-bordure transparent transparent;
+    -fx-padding: 28 16 20 16;
+    -fx-spacing: 6;
+}
+
+.nav-item {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-text-fill: -e2d-texte-secondaire;
+    -fx-font-size: 15px;
+    -fx-alignment: center-left;
+    -fx-padding: 10 16;
+    -fx-min-height: 44px;
+    -fx-graphic-text-gap: 14;
+    -fx-cursor: hand;
+}
+
+.nav-item .ikonli-font-icon {
+    -fx-icon-color: -e2d-texte-secondaire;
+    -fx-icon-size: 20px;
+}
+
+.nav-item:hover {
+    -fx-background-color: -e2d-survol;
+}
+
+.nav-item.actif {
+    -fx-background-color: -e2d-clair;
+    -fx-text-fill: -e2d-accent;
+    -fx-font-family: "Inter SemiBold";
+}
+
+.nav-item.actif .ikonli-font-icon {
+    -fx-icon-color: -e2d-accent;
+}
+
+.nav-item:disabled {
+    -fx-opacity: 0.45;
+}
+
+.utilisateur-connecte {
+    -fx-background-color: -e2d-fond;
+    -fx-background-radius: 12;
+    -fx-padding: 12;
+}
+
+/* ============================================================ boutons */
+
+.bouton-principal,
+.bouton-secondaire,
+.bouton-danger {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-padding: 10 20;
+    -fx-min-height: 44px;
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 15px;
+    -fx-graphic-text-gap: 10;
+    -fx-cursor: hand;
+}
+
+.bouton-principal {
+    -fx-background-color: -e2d-principale;
+    -fx-text-fill: -e2d-texte;
+}
+
+.bouton-principal .ikonli-font-icon {
+    -fx-icon-color: -e2d-texte;
+    -fx-icon-size: 18px;
+}
+
+.bouton-principal:hover {
+    -fx-background-color: -e2d-principale-survol;
+}
+
+.bouton-secondaire {
+    -fx-background-color: -e2d-surface;
+    -fx-border-color: -e2d-bordure;
+    -fx-text-fill: -e2d-texte;
+}
+
+.bouton-secondaire .ikonli-font-icon {
+    -fx-icon-color: -e2d-texte;
+    -fx-icon-size: 18px;
+}
+
+.bouton-secondaire:hover {
+    -fx-background-color: -e2d-survol;
+}
+
+.bouton-danger {
+    -fx-background-color: -e2d-surface;
+    -fx-border-color: -e2d-bordure;
+    -fx-text-fill: -e2d-danger;
+}
+
+.bouton-danger .ikonli-font-icon {
+    -fx-icon-color: -e2d-danger;
+    -fx-icon-size: 18px;
+}
+
+.bouton-danger:hover {
+    -fx-background-color: -e2d-danger-clair;
+}
+
+.bouton-icone {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-min-width: 44px;
+    -fx-min-height: 44px;
+    -fx-cursor: hand;
+}
+
+.bouton-icone .ikonli-font-icon {
+    -fx-icon-color: -e2d-texte;
+    -fx-icon-size: 18px;
+}
+
+.bouton-icone:hover {
+    -fx-background-color: -e2d-survol;
+}
+
+.bouton-lien {
+    -fx-background-color: transparent;
+    -fx-text-fill: -e2d-accent;
+    -fx-cursor: hand;
+    -fx-min-height: 44px;
+}
+
+.bouton-lien:hover {
+    -fx-underline: true;
+}
+
+.bouton-principal:disabled,
+.bouton-secondaire:disabled,
+.bouton-danger:disabled,
+.bouton-icone:disabled {
+    -fx-opacity: 0.45;
+}
+
+/* ============================================================ sélecteurs (onglets, Jour/Semaine) */
+
+.segments {
+    -fx-background-color: -e2d-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -e2d-bordure;
+    -fx-border-radius: 12;
+    -fx-padding: 5;
+    -fx-spacing: 4;
+}
+
+.segment {
+    -fx-background-color: transparent;
+    -fx-background-radius: 9;
+    -fx-text-fill: -e2d-texte-secondaire;
+    -fx-font-size: 15px;
+    -fx-padding: 8 18;
+    -fx-min-height: 40px;
+    -fx-cursor: hand;
+}
+
+.segment:hover {
+    -fx-background-color: -e2d-survol;
+}
+
+.segment:selected {
+    -fx-background-color: -e2d-clair;
+    -fx-text-fill: -e2d-texte;
+    -fx-font-family: "Inter SemiBold";
+}
+
+.navigation-periode {
+    -fx-background-color: -e2d-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -e2d-bordure;
+    -fx-border-radius: 12;
+    -fx-padding: 4;
+    -fx-spacing: 4;
+    -fx-alignment: center;
+}
+
+.navigation-periode .bouton-aujourdhui {
+    -fx-background-color: transparent;
+    -fx-text-fill: -e2d-texte;
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 15px;
+    -fx-min-height: 40px;
+    -fx-padding: 6 18;
+    -fx-background-radius: 9;
+    -fx-cursor: hand;
+}
+
+.navigation-periode .bouton-aujourdhui:hover {
+    -fx-background-color: -e2d-survol;
+}
+
+/* ============================================================ champs */
+
+.text-field,
+.password-field,
+.combo-box,
+.date-picker {
+    -fx-min-height: 44px;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.libelle-champ {
+    -fx-font-family: "Inter Medium";
+    -fx-text-fill: -e2d-texte-secondaire;
+    -fx-font-size: 13px;
+}
+
+/* ============================================================ tableaux */
+
+.table-view {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: -e2d-texte-secondaire;
+}
+
+/* ============================================================ planning : grille horaire */
+
+.grille {
+    -fx-background-color: -e2d-surface;
+    -fx-background-radius: 16;
+    -fx-border-color: -e2d-bordure;
+    -fx-border-radius: 16;
+    -fx-padding: 16 20 8 8;
+}
+
+.grille .scroll-pane,
+.grille .scroll-pane > .viewport,
+.scroll-pane.transparent,
+.scroll-pane.transparent > .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.entete-jour .jour-nom {
+    -fx-font-size: 13px;
+    -fx-text-fill: -e2d-texte-secondaire;
+}
+
+.entete-jour .jour-numero {
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 20px;
+    -fx-text-fill: -e2d-texte;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-alignment: center;
+}
+
+.entete-jour.aujourdhui .jour-nom {
+    -fx-text-fill: -e2d-accent;
+    -fx-font-family: "Inter SemiBold";
+}
+
+.entete-jour.aujourdhui .jour-numero {
+    -fx-background-color: -e2d-principale;
+    -fx-background-radius: 20;
+}
+
+.libelle-heure {
+    -fx-font-size: 12px;
+    -fx-text-fill: -e2d-texte-secondaire;
+}
+
+.ligne-heure {
+    -fx-stroke: -e2d-bordure;
+}
+
+.colonne-jour {
+    -fx-cursor: hand;
+}
+
+.ligne-maintenant {
+    -fx-stroke: -e2d-accent;
+    -fx-stroke-width: 2;
+}
+
+.point-maintenant {
+    -fx-fill: -e2d-accent;
+}
+
+/* Bloc d'une leçon */
+
+.bloc-lecon {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 1.5;
+    -fx-padding: 6 10;
+    -fx-spacing: 2;
+    -fx-cursor: hand;
+}
+
+.bloc-titre {
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 14px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.bloc-detail {
+    -fx-font-size: 12px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.bloc-lecon.selectionnee {
+    -fx-border-color: -e2d-accent;
+    -fx-border-width: 2.5;
+}
+
+.formateur-0 { -fx-background-color: -e2d-formateur-0; -fx-border-color: -e2d-formateur-0; }
+.formateur-1 { -fx-background-color: -e2d-formateur-1; -fx-border-color: -e2d-formateur-1; }
+.formateur-2 { -fx-background-color: -e2d-formateur-2; -fx-border-color: -e2d-principale; }
+.formateur-3 { -fx-background-color: -e2d-formateur-3; -fx-border-color: -e2d-formateur-3; }
+.formateur-4 { -fx-background-color: -e2d-formateur-4; -fx-border-color: -e2d-accent; }
+.formateur-5 { -fx-background-color: -e2d-formateur-5; -fx-border-color: -e2d-formateur-5; }
+.formateur-5 .bloc-titre,
+.formateur-5 .bloc-detail { -fx-text-fill: -e2d-texte-inverse; }
+
+/* Pastille de couleur du formateur (fiche, légende) */
+.pastille {
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-width: 1.5;
+    -fx-min-width: 8px;
+    -fx-pref-width: 8px;
+    -fx-max-width: 8px;
+}
+
+/* ============================================================ planning : mini-calendrier et fiche */
+
+.mini-calendrier .jour {
+    -fx-background-color: transparent;
+    -fx-background-radius: 20;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-pref-width: 40px;
+    -fx-pref-height: 40px;
+    -fx-padding: 0;
+    -fx-text-fill: -e2d-texte;
+    -fx-cursor: hand;
+}
+
+.mini-calendrier .jour:hover {
+    -fx-background-color: -e2d-survol;
+}
+
+.mini-calendrier .jour.avec-lecon {
+    -fx-background-color: -e2d-fond;
+}
+
+.mini-calendrier .jour.aujourdhui {
+    -fx-border-color: -e2d-accent;
+    -fx-border-radius: 20;
+}
+
+.mini-calendrier .jour.selectionne {
+    -fx-background-color: -e2d-principale;
+    -fx-font-family: "Inter SemiBold";
+}
+
+.mini-calendrier .entete-semaine {
+    -fx-text-fill: -e2d-texte-secondaire;
+    -fx-font-size: 13px;
+}
+
+.fiche-titre {
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 22px;
+    -fx-text-fill: -e2d-texte;
+}
+
+.fiche-libelle {
+    -fx-text-fill: -e2d-texte-secondaire;
+    -fx-font-size: 15px;
+}
+
+.fiche-valeur {
+    -fx-font-family: "Inter Medium";
+    -fx-text-fill: -e2d-texte;
+    -fx-font-size: 15px;
+}
+
+/* ============================================================ connexion */
+
+.carte-connexion {
+    -fx-background-color: -e2d-surface;
+    -fx-background-radius: 20;
+    -fx-border-color: -e2d-bordure;
+    -fx-border-radius: 20;
+    -fx-padding: 36 40;
+    -fx-spacing: 14;
+}
+
+/* ============================================================ logo */
+
+.logo-anneau { -fx-stroke: -e2d-principale; -fx-fill: transparent; }
+.logo-branches { -fx-stroke: -e2d-texte; -fx-fill: transparent; }
+.logo-moyeu { -fx-fill: -e2d-texte; }
+.logo-texte { -fx-fill: -e2d-texte; }
+.logo-chiffre { -fx-fill: -e2d-logo-chiffre; }
+
+/* ============================================================ boîtes de dialogue */
+
+.dialog-pane {
+    -fx-background-color: -e2d-surface;
+}
+
+.dialog-pane > .content {
+    -fx-padding: 8 24 8 24;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: -e2d-surface;
+    -fx-padding: 20 24 4 24;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-font-family: "Inter SemiBold";
+    -fx-font-size: 20px;
+    -fx-text-fill: -e2d-texte;
+}

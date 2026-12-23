@@ -1,0 +1,94 @@
+<mxfile host="65bd71144e">
+    <diagram id="diag_formateur" name="Formateur">
+        <mxGraphModel dx="1064" dy="791" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="650" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&#39;margin-top: 0px;&#39;&gt;Diagramme de navigation (Formateur)&lt;/h1&gt;&lt;p align=&#39;center&#39;&gt;&lt;font style=&#39;font-size: 14px;&#39;&gt;Projet Easy2Drive&lt;/font&gt;&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="70" width="500" x="350" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="accueil" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Accueil" vertex="1">
+                    <mxGeometry height="30" width="70" x="60" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Login" vertex="1">
+                    <mxGeometry height="30" width="60" x="190" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="formateur" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;fontStyle=1;" value="Formateur" vertex="1">
+                    <mxGeometry height="30" width="100" x="330" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_planning" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;fontStyle=1;" value="Planning formateur" vertex="1">
+                    <mxGeometry height="30" width="160" x="520" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_plan_lecons" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Consulter les leçons prévues (jour, semaine)" vertex="1">
+                    <mxGeometry height="25" width="300" x="750" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_plan_detail" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Consulter le détail de chaque leçon et horaire" vertex="1">
+                    <mxGeometry height="25" width="300" x="750" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_liste_eleve" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;fontStyle=1;" value="Liste Élèves associés" vertex="1">
+                    <mxGeometry height="30" width="160" x="520" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_eleve_coord" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Coordonnées Élèves (nom, prénom, email, téléphone)" vertex="1">
+                    <mxGeometry height="25" width="330" x="750" y="275" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_eleve_suivi" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Suivi de formation des élèves assignés" vertex="1">
+                    <mxGeometry height="25" width="280" x="750" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_coord_form" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;fontStyle=1;" value="Coordonnées Formateur" vertex="1">
+                    <mxGeometry height="30" width="160" x="520" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_modif_coord" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Modification coordonnées (nom, prénom, email)" vertex="1">
+                    <mxGeometry height="25" width="300" x="750" y="385" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_modif_mdp" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Modification mot de passe (jauge force, complexité)" vertex="1">
+                    <mxGeometry height="25" width="320" x="750" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_autoecole" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;fontStyle=1;" value="Coordonnées Auto-école" vertex="1">
+                    <mxGeometry height="30" width="160" x="520" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="f_auto_infos" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;fontFamily=Helvetica;" value="Consulter les informations de l&#39;établissement" vertex="1">
+                    <mxGeometry height="25" width="300" x="750" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_acc_log" edge="1" parent="1" source="accueil" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;" target="login" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_log_form" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="formateur" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_f_plan" edge="1" parent="1" source="formateur" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_planning" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_f_eleve" edge="1" parent="1" source="formateur" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_liste_eleve" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_f_coord" edge="1" parent="1" source="formateur" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_coord_form" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_f_auto" edge="1" parent="1" source="formateur" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_autoecole" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_p1" edge="1" parent="1" source="f_planning" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_plan_lecons" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_p2" edge="1" parent="1" source="f_planning" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_plan_detail" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_el1" edge="1" parent="1" source="f_liste_eleve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_eleve_coord" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_el2" edge="1" parent="1" source="f_liste_eleve" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_eleve_suivi" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_c1" edge="1" parent="1" source="f_coord_form" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_modif_coord" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_c2" edge="1" parent="1" source="f_coord_form" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_modif_mdp" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef_a1" edge="1" parent="1" source="f_autoecole" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="f_auto_infos" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

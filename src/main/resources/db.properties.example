@@ -1,0 +1,22 @@
+# Copier ce fichier en db.properties (même dossier) et renseigner les mots de passe.
+# db.properties est ignoré par git.
+#
+# Comptes MySQL de DOC-SLAM/SQL/devdb/v0/privilege.sql (mots de passe : ceux définis sur votre serveur).
+# Comme en PHP, le compte utilisé dépend du rôle de l'utilisateur connecté.
+db.url=jdbc:mysql://localhost:3306/bdeasy?characterEncoding=UTF-8&serverTimezone=Europe/Paris
+
+# Connexion, lecture et modification des mots de passe (table MotDePasse)
+db.auth.user=cpt_auth
+db.auth.password=
+
+# Directeur : gestion des élèves et formateurs
+db.directeur.user=cpt_dir
+db.directeur.password=
+
+# Formateur
+db.formateur.user=cpt_for
+db.formateur.password=
+
+# Élève
+db.eleve.user=cpt_ele
+db.eleve.password=

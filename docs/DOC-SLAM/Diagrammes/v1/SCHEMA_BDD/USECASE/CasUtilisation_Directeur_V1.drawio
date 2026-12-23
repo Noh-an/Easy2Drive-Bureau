@@ -1,0 +1,151 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="fxCNI2HvqgAiDMcVaZu0">
+        <mxGraphModel dx="1790" dy="683" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="ExCBGtAudP7K77KDA612-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Directeur de l&#39;auto-école" vertex="1">
+                    <mxGeometry height="60" width="30" x="-20" y="255" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Inscrire un élève" vertex="1">
+                    <mxGeometry height="50" width="140" x="55" y="107" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Affecter un formateur" vertex="1">
+                    <mxGeometry height="50" width="140" x="228" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer les coordonnées" vertex="1">
+                    <mxGeometry height="50" width="140" x="352" y="205" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer les coordonnées de l&#39;établissement" vertex="1">
+                    <mxGeometry height="50" width="140" x="433" y="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer les coordonnées du formateur" vertex="1">
+                    <mxGeometry height="50" width="140" x="545" y="163" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer les coordonnées de l&#39;élève" vertex="1">
+                    <mxGeometry height="50" width="140" x="573" y="234" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;CRUD(Gérer):&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Créer&lt;/div&gt;&lt;div&gt;Consulter&lt;/div&gt;&lt;div&gt;Modifier&lt;/div&gt;&lt;div&gt;Supprimer&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="190" width="120" x="-200" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="S&#39;identifier" vertex="1">
+                    <mxGeometry height="50" width="140" x="60" y="255" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-33" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-4" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-25" value="">
+                    <mxGeometry relative="1" width="160" as="geometry">
+                        <mxPoint x="399.99999999999955" y="190" as="sourcePoint"/>
+                        <mxPoint x="600" y="165" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-34" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-5" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-25" value="">
+                    <mxGeometry relative="1" width="160" as="geometry">
+                        <mxPoint x="240" y="285" as="sourcePoint"/>
+                        <mxPoint x="200" y="290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-35" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-7" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-25" value="">
+                    <mxGeometry relative="1" width="160" as="geometry">
+                        <mxPoint x="410" y="340" as="sourcePoint"/>
+                        <mxPoint x="516" y="340" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt; includes &amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="30" width="110" x="23" y="183" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt; includes &amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="30" width="110" x="209" y="187" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt; includes &amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="30" width="110" x="243" y="262" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-43" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-8" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-7" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="510" y="400" as="sourcePoint"/>
+                        <mxPoint x="569" y="403" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-44" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-14" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-7" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="500" y="410" as="sourcePoint"/>
+                        <mxPoint x="559" y="413" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-45" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-17" style="endArrow=classic;html=1;rounded=0;entryX=0.973;entryY=0.814;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-7" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="440" y="510" as="sourcePoint"/>
+                        <mxPoint x="499" y="513" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-46" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer les coordonnées du directeur de l&#39;auto-école" vertex="1">
+                    <mxGeometry height="55" width="150" x="535" y="292" as="geometry"/>
+                </mxCell>
+                <mxCell id="ExCBGtAudP7K77KDA612-47" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-46" style="endArrow=classic;html=1;rounded=0;entryX=0.793;entryY=0.94;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.007;exitY=0.34;exitDx=0;exitDy=0;exitPerimeter=0;" target="ExCBGtAudP7K77KDA612-7" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="594" y="554" as="sourcePoint"/>
+                        <mxPoint x="410" y="460" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="3" edge="1" parent="1" source="ExCBGtAudP7K77KDA612-2" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ExCBGtAudP7K77KDA612-25" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="160" y="350" as="sourcePoint"/>
+                        <mxPoint x="210" y="300" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Consulter" vertex="1">
+                    <mxGeometry height="50" width="140" x="27" y="364" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-6" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-4" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="ExCBGtAudP7K77KDA612-25" value="">
+                    <mxGeometry relative="1" width="160" as="geometry">
+                        <mxPoint x="145" y="339" as="sourcePoint"/>
+                        <mxPoint x="35" y="334" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt; includes &amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="30" width="110" x="106" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-11" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-8" style="edgeStyle=none;html=1;" target="GPW-Eld7T4zcmI8Lq8DH-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer le planning de l&#39;élève" vertex="1">
+                    <mxGeometry height="50" width="140" x="177" y="457" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-12" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-9" style="edgeStyle=none;html=1;" target="GPW-Eld7T4zcmI8Lq8DH-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer le planning du formateur" vertex="1">
+                    <mxGeometry height="50" width="140" x="32" y="484" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-13" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-10" style="edgeStyle=none;html=1;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="GPW-Eld7T4zcmI8Lq8DH-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer les leçons d&#39;une journée" vertex="1">
+                    <mxGeometry height="50" width="140" x="-113" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Archiver" vertex="1">
+                    <mxGeometry height="50" width="140" x="315" y="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-15" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-14" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.066;exitY=0.185;exitDx=0;exitDy=0;exitPerimeter=0;" target="ExCBGtAudP7K77KDA612-25" value="">
+                    <mxGeometry relative="1" width="160" as="geometry">
+                        <mxPoint x="479" y="326" as="sourcePoint"/>
+                        <mxPoint x="327" y="376" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt; includes &amp;gt;&amp;gt;" vertex="1">
+                    <mxGeometry height="30" width="110" x="243" y="296" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-20" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-17" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="GPW-Eld7T4zcmI8Lq8DH-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer le compte d&#39;un élève" vertex="1">
+                    <mxGeometry height="50" width="140" x="481" y="382" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-19" edge="1" parent="1" source="GPW-Eld7T4zcmI8Lq8DH-18" style="edgeStyle=none;html=1;" target="GPW-Eld7T4zcmI8Lq8DH-14" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="GPW-Eld7T4zcmI8Lq8DH-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Gérer le compte d&#39;un formateur" vertex="1">
+                    <mxGeometry height="50" width="140" x="330" y="426" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
